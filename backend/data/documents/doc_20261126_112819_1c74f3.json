@@ -1,0 +1,99 @@
+{
+  "id": "doc_20261126_112819_1c74f3",
+  "document_type": "bill",
+  "filename": "scan_1795692494979.jpg",
+  "created_at": "2026-11-26T11:28:19.611899+00:00",
+  "created_at_formatted": "Nov 26, 2026, 11:28 AM",
+  "processing_status": "partial",
+  "extraction_accuracy": 96.2,
+  "summary": {
+    "vendor_name": "DIWALI GIFT PACKING EVENT"
+  },
+  "thumbnail_b64": "data:image/jpeg;base64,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",
+  "dynamic_fields": [
+    {
+      "key": "vendor_name",
+      "label": "Vendor / Organization Name",
+      "value": "DIWALI GIFT PACKING EVENT",
+      "confidence": 0.994,
+      "needs_review": false,
+      "category": "institution"
+    },
+    {
+      "key": "currency",
+      "label": "Currency",
+      "value": "INR",
+      "confidence": 0.9,
+      "needs_review": false,
+      "category": "financial"
+    }
+  ],
+  "structured_data": {
+    "document_type": "bill",
+    "processing_status": "partial",
+    "bill_number": null,
+    "date": null,
+    "vendor_name": "DIWALI GIFT PACKING EVENT",
+    "customer_name": null,
+    "total_amount": null,
+    "tax_amount": null,
+    "currency": "INR",
+    "dynamic_fields": [
+      {
+        "key": "vendor_name",
+        "label": "Vendor / Organization Name",
+        "value": "DIWALI GIFT PACKING EVENT",
+        "confidence": 0.994,
+        "needs_review": false,
+        "category": "institution"
+      },
+      {
+        "key": "currency",
+        "label": "Currency",
+        "value": "INR",
+        "confidence": 0.9,
+        "needs_review": false,
+        "category": "financial"
+      }
+    ],
+    "fields_detail": {
+      "vendor_name": {
+        "value": "DIWALI GIFT PACKING EVENT",
+        "confidence": 0.994,
+        "needs_review": false,
+        "source_label": "Vendor / Organization Name"
+      },
+      "currency": {
+        "value": "INR",
+        "confidence": 0.9,
+        "needs_review": false,
+        "source_label": "Currency"
+      }
+    }
+  },
+  "raw_text": "DIWALI GIFT PACKING EVENT\nTABLE-WISE VOLUNTEER REQUIREMEN",
+  "warnings": [
+    "Failed to parse user confirmed corners (cannot access local variable 'json' where it is not associated with a value); falling back to auto-detection."
+  ],
+  "detected_corners": [
+    [
+      0.0,
+      49.337493896484375
+    ],
+    [
+      430.9075012207031,
+      0.0
+    ],
+    [
+      565.5775146484375,
+      181.99749755859375
+    ],
+    [
+      0.0,
+      499.5774841308594
+    ]
+  ],
+  "perspective_applied": true,
+  "original_image_path": "/Users/adminte/project/Ocr extraction/backend/data/images/doc_20261126_112819_1c74f3_orig.jpg",
+  "corrected_image_path": "/Users/adminte/project/Ocr extraction/backend/data/images/doc_20261126_112819_1c74f3_corrected.jpg"
+}

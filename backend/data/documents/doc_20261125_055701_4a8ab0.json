@@ -1,0 +1,98 @@
+{
+  "id": "doc_20261125_055701_4a8ab0",
+  "document_type": "bill",
+  "filename": "scan_1795586216810.jpg",
+  "created_at": "2026-11-25T05:57:01.193997+00:00",
+  "created_at_formatted": "Nov 25, 2026, 05:57 AM",
+  "processing_status": "partial",
+  "summary": {
+    "vendor_name": "TABLE-WISE VOLUNTEER REQUIREMENTS"
+  },
+  "thumbnail_b64": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wAARCADkAUADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD0aCxFugGcnuasABegpdwKimk1qkApOaej7RUYGTTJ38sbc80wIriUu1QUE5oFSAUooxS4pALS0lAoAcKcKaKeKAAU4UmKcKAFooooAWlFNpwoAUU4UlKKYh1FJS0AOpwpgNOoGLRSZpaQCiiiigBaRzhT9KWmSY2HJxxQBU05zJEzF2Y5xzV8VWto1jj+XoTnirAoAdSUE0lABSGg0lABSGjNITTACaTNJmmk0AQo3FLupFXAprcUwBpSo4quzFjk0O3NR5pMY+gUgopCH0tMFOoAWiiigBwp4pgpwoAeKKSloAWlFNpaAHUoptOoAcKWmiloAcKWminCmIUUopKWkMWlpKWgAFLSUUALVa9OLZ/pVmoZQGG0ruB60gG2QItkyc8ZqzUaAKoAGAKfQAtNzRmmk0wFzSZpuaM0AKTTc0ZpM0ABNITQaQ0AL0Wqsz46VM7YWqUjZNUA0nJoFJSg1Ix1LTM0uaBDqUU0GnCgBaWkpaAFFOHWmA04UAPFLTaWgB1FJRSAeDSimCnA0AOBpRTRS0APpRTBThTAcKWm0uaAHA0tMzS5oAdRmkzRmgB2ao38hVYwHK5bHWreapXjxGWGN03lm456UAXkPFONMU8UpNIAJphNBNNzTAM0ZpM0maAHZozTc0ZoAUmkJpM00mgCKdsDFVCaWSQs1R5pgVdQuZoIlMChnZsc9qksnma2Uz48w9cDFZ2uuiW6OyhyG4Uk8/lVzT3LWkZKquR0U5ApAXs0oNMBpwNAxwNOBpgNOFADxSE4FANNf7poAr2p3yySbiecYq6DVGyxsOB/EauikIeDS5pmaXNAD80uaaKUUAOFOFMFOoAcKUGmilzQA4GlpoNLmgB9GaZmlzQA7NGabmjNAD80ZpuaM0ALms+ZA2qRH0GfrV8mqCjOpOTngcflQBog8UE00GjNAATTc0E03NAC5opM0maAFzSE0Gmk0ALmkzSE0maBlChqWsvUbyS1uo/3qxxMMcoWyc+1UIra/M0EETqxUbsE7SRV3TGLWUTbt2RnIqlrASWKFZI5HUnPyZrTsFUWcWF2/KOPSkBYFPFIKM0DHCnCmZpwNADgaZKf3bfSlzUcxPlsOOnc0CG2fEC81bBqrbKEiVQc1YBpAPzS0zNKDQA8U4UwGlFADwadTAaUGgB9LTc0ZoAfmjNNzS5oAdRmmZpc0gHZozTC2KAc0ASZozUeaXNADiaiRVMhfaQ3TJpxNV7edpWdiRgHAAoAuZpC1QpMkgOxg2Dg49aorPO+pFM/uwT0YcY9RQBp5pKbmjNMBaKTNJmgBSaaWGcZ5oY8VUhO64lJ7HAoGWs03NFJQBX28VhaqVfUI08iSR1GVK5wM10PArnr+W2m1hI5cmRCNqrwT079e9UIj1tf9QNwXHrj+prVRtlsvI4UdKy9amcuIo2/hyUzjfk9BWi6/wCjBemABgUAWI2ygNPBqGPhRUgNIY8U4GmZozSAkzVa8I+ztmpt1Vb0oYCJG2qSOaBE9sf3KY9KsA1Vt1EcSqCSAOCanBoAkFOqMGnZoAeDTgajBpwNAD6UGmZpc0ASZozTM0ZpASZozTc0E8UAQNO32tYx93GTVrPFUVlY3jIcYA4xVwHigCrqD/6MR6ntU8Z+RR7VXupApTKg5OORnFTg8UAS5ozTM0uaABzgHmqlrGkaOVbcrHPSpbhgIWJJAx1qGJEFmVVjtweTxQAae26Fm24y1RWV0Zr6dBZPCq8mRhgsc1YtwEgGGDDqCOajsnleMtI0hJPG9Qv6UAX80mapxXDPdyxY+VO9W80wFzSZpCaTNAAx4qvbYKswIJY5JqC41BIbtbaUbPMX5Gz9485GKktCphBToeaBlrNNzQTTCaAGseKxJr64bUxAoAUNggp1Hrmtd2wK5qBC2vPM5Uk528DgfnVCHXs0raqsKPwccbScVqz5MYGecisz7RaPrJjFsDOD/rC39K0Ll2Hl7TjLAUAWkPFPzUa9KdSGOzRmm1XubkQBeMljgCgC0WqnfsfKUAZywqcNkVWuXCyxfIGJOB7UhF2M8CpQahSpRQMfmnA1Tud5jwpA56k1YT7opCJQacDTAajmlEUTP1xQBZBpahhk3xq3qM1JmgB1LmmE4pFcMMqcigCTNBPFNzSE8UAVoo3F/LIy4XGAc0jaiv28WqhS3fnkVHZFjPcOx5LflTY2ujqrbraJIAD+8GCzelAD7w5u7fILDOMdhTtQupraJPJjd2Y4+Vc4pXlQ3qRFCWxuz2FRahHczmOK2u0gzywP3mHtQBehZjEhf72BnileVY4y7H5RVa8Yra4ycnAyOtNnDtaqigsTigCW6ffZuV/iWomDf2aqRqX3AD86bdkpZqgX0B5oum2WSqDjOBQBMpNtY5AAKIThjimWE8txC0su3k8bTxih3S0sSXVpFUcjqTmnWs/m2wkMZiB6IwwRQAlrzczP6mrhbiqVnO00bMwxhsDipUnWVCUOQOKAIYXklvJG8w7FJG31q7ms+xOfMbjlqvZpgZWt6aL+JHDsksRyjL1/OmeH7qaayeGdNr27eWWByG960LtykDMOvaljAVAAAO5x60DJSaYTSFqYWoAilfCk9cVgacIft8ssW8tIpMmT9056dK2biQJE7ltoVSc+lY+jxsfOuGmMxc43MMMMdiKoQ2DzH1UkvGV3nGOvf2rVkOJYxxye9ZOliJryQ/6P5wyTtB3Dnv2rVZgbhFxk4zmkBaWnUwdKXNADqo3wyY+v3u1WyapXEzfao40bjqwoYE7TIhUE8t0FQzKsk8X7wKVOcetQzEfbIs55FJIxbUoR2ApAay9KfmoVan7qAKt+4URE5+90FXkPAqhdGJpoVdmDbsgDvV1TQBNmq93JsizsD89DUoPFVb8M8AVQSSw6UgLsTZRcDHFS5qvHwoHoKkzQA2c5icBgvHU0lquyBV3bveob5gLRyRnFOt5AtojMdo25Oe1AFvNNY4GaiinjmXdG2R06YpJ2CwuSccHmgCOzjMauWGGY5NQWhg+33CxtM0i/eZ+nPYU+xZvsgZ2yeTmqOjv5lxeTZyWf1470AaMYT7e58wl8fdx0pl5OkV5br5CO8hxuY/dGf/r1Fa4N/O2TnpUFy/ma/boRkKMjOPfpQBo3cir5YKBstjnnFMvJNvlID8xPSorxs3duCCQT0pbsO1xAVOMHn6UATXMkWY4pN2WPGFzUGpE7YVH97rTriWdbuFU/1bH5uKZeEPcwIwBU0ATX87W+nyyIcMq8EDNJayMdMR5HZiUyWYYJqprjFdP4UEbhnjNWUKxaYgkbCiMAnHtQAtq5FmS3A5osgI7M/Uk0K0aWWdx8vGc4pd6RWhZDxjIzQAunACFmXoWq7mq1tIXhVmABPpUxNAyG5wybCDyaeDxUFwW8yIL/AHufpUhNMBSaYTSFsmk3UAU76URWsjNH5ox9z1qCyRFgYx2n2bPOOOffin6mM2Mg3bTxg596qafdMmlPJJIW8vIBPb+VUIZpEYjvLjHzBuS+W5OfetHA+25zyF6VT0ySWWaZ5yfMGB2xj8KtxoRdSOTkEDHtSAtg0ZpBRmgAJqo//HwDsHT72KssazvNJ1F4wSQFz1pASFka5C5O5RmmAg6n16JwKYvOoPkHAXr2p0KH7bJIQemATQBoqadmqf2nNx5SgEjrzVndQMqzc6hDxmtANxVAsn2sfN8+3pio7uOSSeLEqKvHDHGfXFIRrBqqXsrh4lRsAtzz1qZTgVWuAXuYeDgHNAFt7iOFN0jYFTJIrqGU5B5FZeotAkSNOHYbsAL6mr8eAgA6AUAR6hLEttiVSykgYBxS3Ah/s+QShhEE52nBA9qraj8wiGMktxSasxGmSYAPT3oAs6Z5Q0+HyQ+wjjf94/WpbtiLaTGM7eM1BpuV0+3B/uDtS30xitXYKGPYEZoAbDM0WmeZt3MFJxnrUemRJFFIVyC7biGcNj8qXzHk0/fbKm9l4DDAzRa+clqPPEfmckiMcUAPswoeVlcPlucdqhiDPqbySou5SQhCHIH16UacXWJlcYIbjjtS20Msd1K8l08gPRD0WgCxJMn25IirF8Zz2pj3DtqCRI42AZYe9Qrt/tB280F8fdx0FJHOjai6LGuQOX70ATvMzX6Rh8KBkj1p0gR7tMuN6jO2qaEvqrt2QY6+1Nicyau5fgqMAe1AFi+QtNE2/AGRt8zbn/GpLsSPbBQVGSN248YqO5s4LieOWRCzrwDnpUOpktHGu7jdzQBYugRYbO2ADimyyiGwTCBuBtBGaS6VngVFGeajvm22yL3JxQBpW7loEYgAkZwKmzUEPEaj0AqTdQMGx171EzUrtxUDNTAcWpu+o2am5oAL6NJbYq6yMMgjy/vZqokaNp7xxI/zAghiMk+9O1m4kgsyYo5XYnH7s4x9az5j5Gio/msjPg7uTz171Qi/pltLa2pSYx53EgIuMD39altizTzsem7Aqpo7M1kWdmZixzuHpxVq1yRI3qxoAuZoLU0nFUba+NxPIm0AJ9c0hl1jxWZEc6lOeRgVoM1UoJA8sxEYXDYz60gCGV5biX5gYxwBSW0jNczAsSAcAdqWBgS+EC4PYUW8vm72wMZ4I70ANW6c6oYFwEC5PHJNaG7ise1QPqk06yKyYx1JINameKAKyNu1OTr8qAY7VBdsH1i1Qgnbz0p9qxN5P6A0Bd+pb5ETKcIec4/lQI1QeKrs7m8QB8IByPWnJPG0hjDqXHVQeRVdSTqLDBwFpARauzGa1ULkF+wzWup4rNkB+3qd4yRwpkx+nepjeKt2tsVbcy7t3agB00kbXUcZDFxyMdKbfDcsZ83YFPP7zZn8agn3SajCVzhBzxUtzbw3BjaVN5U8e2aAL0bEIAeuPXNUtVb/AEdcZOWHAqK6vJLee2jTZiRtpz1qS5dPNiV1LZPHOKAJpphbWbPtLBF+6OM1Gs5eyWRUKkrkL1IqvqzTtaCOCIybzg47CkkLQ6UBtKsqAYB70AXLUv5C787u+arWV29zNcbtm1Gwu3Oce9JG032H5TiUocbj3qDSYpYoJDK6OzuTlDkfnigCa3x/aE7ZyfWnW5Jvpnxx0zSwbQ8pVlYk84PSktpFbewTbk8nOc0APiVhdyyMDg9DSQ3Ae7lGxRt43DqaitJC7TNuJ+bjJ6U21QI8rhwxY84GKAI7m6kGu28KSHYVyy5OO9WLsPLLDgZVTk1nFEbXllRwSFO5QvTj1qa4kLahAoJ45oAsXVwfPhiDspzk4q1cDzQi7gAT3PWqEkzC8jQAYI5OKbdSk3kCA4bqKBm8rcUpeqol4oMlAErvULNTGkqMvTAkLUm6ot9JvoGUfErOYoY0YAls4zjP49qbqjmDRY+G429Mt+v9au6pZXF1KnlldgUjBcrg+vFQanNDbW8UVynmbhjOM4PHNUSWNLO/ToW+X5hn5WyPzq6qKgwBgVBZv5lrE4XaCvAqxQA2RwiMx6AZrK0xhKJ7hScyMcqe1acxIjbC7jjp61UVBHCzCPy2wcjOaQBb3f2mBnK7cEjrmmWsitGzBAoz2qGwcLp+7gckmiIstk7A4JyelICW2mE0LOQoGT0pLNRHCQHDgsTkVBE2zTWOAPlNS2T/AOiIzYHFABZuHLFUlRQeA/8AhSWDuftDFmYbzjLZqSKdJFcqxOD3BFVtLY/ZpHxwXJGe9AF22ZHLsuck85oiilW5d3uGZT0TGABTLOUSxFgoXntTba6ae7nj4xGcfd/rQAW3zancuD0AGMVahdjNIGUDB+8O9UbAl7u7kyMb9vA9Ks2UryPNubIDYHNICY20P2rzvLHmEfeqqCG1skjlYsCmxu761KmcxogI+bv9KIVLatcSEHCgKDmgC2N4uid3yY6ZqpqMkgurRF+674bk8flS27br+dhnGMciq8wuJNZjbymMSfxHp0oAsXDganagsO+AatTIzXELKygL1BPJqq0TtqqTYHlomPxpJGZtTTPRV4oAdrE7R2ybWIJcdO9OvpQlmQcc4HNUtVYtNalEVmV+c44B+tT3qGaJVVcnOaAJnkEGnM7HAWPqfpUWl7l0tex5wTReMPsTx5ALjYufWmWrumkKxYMwQkmgCTTifIdiDlm9OtLaqYopN+cE554qGFmi09jnBwSPamxyb9NZpd2CDkjrigZPaT7rVpBFsxnAHeo9OYmBmOPmbPFLb7GsMRFipBA3Hmls4vIg2+5NAhYLhZLiWNWYshwQRxTfMX7eU2LkD72Oaqaa6Nc3ki4yZOvOcUtuwOoz5BJHQmgZP57/ANpeVgbQuc45ppbOqqpbO0ZC/hUcEbjUJJSCExxmnIAdQaQOhIGCAeRTA1A/FBeoN9NMlAyZnqNpKhaSomkoAnMtJ51U2kphloGdWwrD1vUGtCkcZwzDn5QePxIrcauf1mGS4u4lQ25VcbwxAfGe2asg1LRQtrEASRsHX6VPTEACgDoBTqQEVxMIYXkYEhRkgdapGYXGnu8St8ykAHrU9/zaSICAzjauaoO7xaGGLndt6r9aQD4IVh00JIAvy5bA70h8qOyxvKoRjJHNLcts0vOTnaMZPNQ3R/4lgzkkqKQBIoGnbEYsu0c9yKmiIjsRjoEz6VXnj/0FEGegGBTruQQWBGCcrt+lAxunOP7MZ3O1eckc1LbLHHpo8pjs2k5xg1VD+VoZ4CnZ0A9atRso01DIxA2DJoET2ODaqRnBJ61V0pSr3L5XBf7oHSrAJhsC0J3EKSuaisWCae7spD4Jc5zk0AWbJ1lhZxGEDMeA2c0lgT5LnAHzHpUOmfu9LDMP7zHmp7Vg9sHVNhbtmkBVsGLaldlyCy8cVPaTtNNckvkK+0DA4pLOOSFGEm8knOWI/pVfSS3kzSt/HIWoET2jE3U5J4J4FVzOZ9aKKzqI17Nwfwqe0leWNncg5Y4x6VWt4YkvZXSRS+TuA6jNAySKQNrE/XKoBnsKcC51J2z8m3GKrWQzf3khPO7H4VNbTPLczEsDGDhRQAy5MI1KBWSRnk9D8vHTNSXLxfaIVkMgOcjaeD9ahEJbWRI06cLxHnnFWLjymu4VZCzDkH0oATU5FjsWZo0kIIwrdzUqkNaKGCpuQDaOg4qjq4gaKIzysgD8bRnJqzczfZ7XKqGIwADQA8oq2nlF+CMbvrUUiPHYeVEC5xjmm3Fy6WYkULvOOD0qK9mP2JWZipOM7eKYyWQmDTggQ5Ixgc4qRAy2O1G2vs4LdjVa5maKwXYxDYABFSTytHp7sclhHz+VACWKlI3ctGd7ZwhyOnrSW88TyTMgYFTgk1V03MemjLjJycjtRaERwMVkD85zjFAD7KUvLPLub5m4B7UlkH8+aV0Ks5qO1naSNy5B57DFM059yudxOW9elAGtvo3E1EpqQMMUxgxwOarSSc06aXtVVmyaAHF6TdUeaQmgDuGqm9pbtOZ2hRpDj5iMnirr1C3WmSNpaTFOoAz9UkSK03PEJBkcHoPeq2pDdpyKNqqxUcdAKTXpygt4tuRI+Dnp/Kn6ghKQRqcAuBjtSAL1VFoinoCOM9aZcqpjQMwVegB9alvYWk8sKucNz7VXvAHnhQnjOcUgEu52gjQrzk80l7KiWZkddy8cHikvBungX1NOvViaALKzKCcDb60DK120Z0xSFChsFVq7IhazCKOw4qG7gEkEUYZRhh944yKluWBaOFSQ5PBzgCgRNK/k2jMMAqnH1qulxI+kNLMMsVPTFT3MggtWdlD4H3T3qKRohYBSCiOAAFGcZoAkh40xA7AZTqfepo/3dsMEtgfXNV7gstskaIWBwOnQfSpJG+z2p29QuFz69qAKlh5qWcxc5bcSARjHFFj8mn7iDzljipEeb7BvdC8mDkE4zTSjmyVI1EbEdAelIBbTYIMx5wT3qC1t3juriVxy5GCGzUzMLa0LEAbFyQKrWIb7NI4cZYkhiOn54oGLpgO2dyckyHnvVi1IO/Ear83VR1plurSWZDyht2fmUYxT7QILZfLk8xOcMKAK0AzrUrls4Tvins7S6llfuxjDfWkskb7VcytGV3HgkYzTo/KF3MqB94wWJzjnnigClq2HmtlLEZfHU1NqDGQRwL1c5zRcwzS30DBf3SdST3qWYYkiIg8zLYLcfIPWmBDeksIrYHBbvmluxvCREjA5we9WJVbfFthVwThmJxtHrSyrMJIvLRGUn5yx5A9qAK10pfYgOB1+tO1BitjJtGSVwBVh1l3p5ezbn593XHtVXURCY182bysHIII5/OgCtb749LTYpLFc4PvSCNlsyFU72HIPHNWVjAtgkTbBtwp64pnlsINhkJfbgvjnPrQBXhikitioA3mpbKAwRlTjJOeKcse2ERl2YgY3E8/WnQoIYljDMwUYyxyTTAsA0jvgUzdUUj0DGu+TUe6mM9Rs9AEu+jNQbiadk4pgehOKhIqw4qBhQSNo7UUUAZV7dSLqEcEYiJIBy5AI+lTuSLiMFkweikc1K/8Ax8ACEkkcyYGBTWtoWnE5TMgGA3pSAhmVTcxZnKHnEYP3qimSE3ibmIlwSoHcVbZV3Bio3Docciozg0hlRkh+2rkN523IPOMUy4gkmnThTEvJycc1dAzUMltJJMrid1UEZQDg0AQzoHuYR9nZ8HO/sKsSK3mRbYVcE/MxP3RVgLS4piKl1CsiqWlMaqc8Y5/OlljlaNViKjpksO1SzW8U+PMQNt6ZqQAAYHSgCGVJHjAjk2NkEnGeO9Q3720dqWu+YgR2J5/CrlMYAgggEHsaQFXy1mtFVMxowBAXg4pHhV4DCxYqV2k55qw1Rk0DIJv3NudkZk2jAQdTTYQ89ufPi27uq57VPSigBI4kjTYihV9BQU2xlYwBgcDtT6QmgCpardBXN0ULE8BewqxjNBOaUdKBlcQsJmcysVPRMDAqTApxIphagQ8YpaYDxSFqAFJqvcW0NzjzYw+3pntUhakJoGRsAowBgCoWbmnSNiq7NzQA/dS5qIGnrTAUtxVeR6klfAqm75oEDNTQCxpucmrESjrQMdHCTU3kcUCVVFMkusDimK5371E1FFAiM0lFFIBGqJ6KKBkLGojRRSBDlp4oopgOpKKKAA0lFFIApjGiigCJqjJoooGApRRRQApPFRsTRRQIbmkZiBxRRSAi3k0m40UUAPDHFRu5FFFAEXmNS7yRRRQBVmds9ahBPrRRSGBYg0pkYDtRRTEU57h9+OMVD5je1FFACiQ0G6lXgED8KKKAI/tUzdW/Sl8x26saKKAP/9k=",
+  "dynamic_fields": [
+    {
+      "key": "vendor_name",
+      "label": "Vendor / Organization Name",
+      "value": "TABLE-WISE VOLUNTEER REQUIREMENTS",
+      "confidence": 0.999,
+      "needs_review": false,
+      "category": "institution"
+    },
+    {
+      "key": "currency",
+      "label": "Currency",
+      "value": "INR",
+      "confidence": 0.9,
+      "needs_review": false,
+      "category": "financial"
+    }
+  ],
+  "structured_data": {
+    "document_type": "bill",
+    "processing_status": "partial",
+    "bill_number": null,
+    "date": null,
+    "vendor_name": "TABLE-WISE VOLUNTEER REQUIREMENTS",
+    "customer_name": null,
+    "total_amount": null,
+    "tax_amount": null,
+    "currency": "INR",
+    "dynamic_fields": [
+      {
+        "key": "vendor_name",
+        "label": "Vendor / Organization Name",
+        "value": "TABLE-WISE VOLUNTEER REQUIREMENTS",
+        "confidence": 0.999,
+        "needs_review": false,
+        "category": "institution"
+      },
+      {
+        "key": "currency",
+        "label": "Currency",
+        "value": "INR",
+        "confidence": 0.9,
+        "needs_review": false,
+        "category": "financial"
+      }
+    ],
+    "fields_detail": {
+      "vendor_name": {
+        "value": "TABLE-WISE VOLUNTEER REQUIREMENTS",
+        "confidence": 0.999,
+        "needs_review": false,
+        "source_label": "Vendor / Organization Name"
+      },
+      "currency": {
+        "value": "INR",
+        "confidence": 0.9,
+        "needs_review": false,
+        "source_label": "Currency"
+      }
+    }
+  },
+  "raw_text": "TABLE-WISE VOLUNTEER REQUIREMENTS\nACKING EVENT\n1. TE Wish Card - 7 (Pod)\n5-7 volunteers required\n4 volunteers should be seuted in the pods\nWrite Diwali wishes on the wish cards\nAssign volunteers who are interested and have gd hg\n2. Tin Jar (Green) - 5 (Table 1)\n3-5 volunteers required\nPut one packet of cashews inside each tin\n3. Tin Jar (Purple) – 5 (Table 2)\n3-5 volunteers required\nPut one packet of raisina inside each lin\n4. Tin Jar (Yellow) - 5 (Table 3)\n3-5 volunteers required\nPut one packet of barf inside each in\n5. Tin Jar (Sky Blue)– 5 (Table 4)\n3-5 votunteers required\nPut the candle and badge packet inside each tin\n6. Inside the Carton Box - 8 (Tables 5 & 6)\nPlace all 4 coloured tin jans inside the carton box\n7. Inside the Carton Box - 8 (Tables 7 & 8)\nPlace 1 umbrella inside the carton bo»\nPlace 1 wish card inside the carton box\n• Check that the box contains all 4 coloured tin jans, 1 umbrella and  a\nClose the carton box after completing the check\n8. Courter Cover / Label - 8 (Tables 9. 10, 11 & 12)\nPut the carton box inside the courer cover\nStick the label on the courier cover\nSend the package outside for scanning\nt",
+  "warnings": [
+    "Failed to parse user confirmed corners (cannot access local variable 'json' where it is not associated with a value); falling back to auto-detection."
+  ],
+  "detected_corners": [
+    [
+      265.5839538574219,
+      245.63265991210938
+    ],
+    [
+      720.0,
+      650.3683471679688
+    ],
+    [
+      470.7394714355469,
+      1054.8466796875
+    ],
+    [
+      0.0,
+      585.2724609375
+    ]
+  ],
+  "perspective_applied": true,
+  "original_image_path": "/Users/adminte/project/Ocr extraction/backend/data/images/doc_20261125_055701_4a8ab0_orig.jpg",
+  "corrected_image_path": "/Users/adminte/project/Ocr extraction/backend/data/images/doc_20261125_055701_4a8ab0_corrected.jpg"
+}

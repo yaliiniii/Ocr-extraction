@@ -1,0 +1,145 @@
+{
+  "id": "doc_20261126_113403_615ea9",
+  "document_type": "bill",
+  "filename": "scan_1795692841147.jpg",
+  "created_at": "2026-11-26T11:34:03.167319+00:00",
+  "created_at_formatted": "Nov 26, 2026, 11:34 AM",
+  "processing_status": "completed",
+  "extraction_accuracy": 72.4,
+  "summary": {
+    "vendor_name": "HASBAN N",
+    "total_amount": "29733.00",
+    "date": "22/07/2029"
+  },
+  "thumbnail_b64": "data:image/jpeg;base64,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",
+  "dynamic_fields": [
+    {
+      "key": "vendor_name",
+      "label": "Vendor / Organization Name",
+      "value": "HASBAN N",
+      "confidence": 0.612,
+      "needs_review": true,
+      "category": "institution"
+    },
+    {
+      "key": "fees_amount",
+      "label": "Total / Fees Amount",
+      "value": "29733.00",
+      "confidence": 0.69,
+      "needs_review": true,
+      "category": "financial"
+    },
+    {
+      "key": "payment_date",
+      "label": "Payment / Bill Date",
+      "value": "22/07/2029",
+      "confidence": 0.773,
+      "needs_review": false,
+      "category": "meta"
+    },
+    {
+      "key": "currency",
+      "label": "Currency",
+      "value": "INR",
+      "confidence": 0.9,
+      "needs_review": false,
+      "category": "financial"
+    }
+  ],
+  "structured_data": {
+    "document_type": "bill",
+    "processing_status": "completed",
+    "bill_number": null,
+    "date": "22/07/2029",
+    "vendor_name": "HASBAN N",
+    "customer_name": null,
+    "total_amount": "29733.00",
+    "tax_amount": null,
+    "currency": "INR",
+    "dynamic_fields": [
+      {
+        "key": "vendor_name",
+        "label": "Vendor / Organization Name",
+        "value": "HASBAN N",
+        "confidence": 0.612,
+        "needs_review": true,
+        "category": "institution"
+      },
+      {
+        "key": "fees_amount",
+        "label": "Total / Fees Amount",
+        "value": "29733.00",
+        "confidence": 0.69,
+        "needs_review": true,
+        "category": "financial"
+      },
+      {
+        "key": "payment_date",
+        "label": "Payment / Bill Date",
+        "value": "22/07/2029",
+        "confidence": 0.773,
+        "needs_review": false,
+        "category": "meta"
+      },
+      {
+        "key": "currency",
+        "label": "Currency",
+        "value": "INR",
+        "confidence": 0.9,
+        "needs_review": false,
+        "category": "financial"
+      }
+    ],
+    "fields_detail": {
+      "vendor_name": {
+        "value": "HASBAN N",
+        "confidence": 0.612,
+        "needs_review": true,
+        "source_label": "Vendor / Organization Name"
+      },
+      "fees_amount": {
+        "value": "29733.00",
+        "confidence": 0.69,
+        "needs_review": true,
+        "source_label": "Total / Fees Amount"
+      },
+      "payment_date": {
+        "value": "22/07/2029",
+        "confidence": 0.773,
+        "needs_review": false,
+        "source_label": "Payment / Bill Date"
+      },
+      "currency": {
+        "value": "INR",
+        "confidence": 0.9,
+        "needs_review": false,
+        "source_label": "Currency"
+      }
+    }
+  },
+  "raw_text": "HASBAN N\nDaR1023\nM--BA19-03-CHAS-1-1-A\nChAS Bounh\nHamora Collbege\nR. (Momns) Hanukert\nEWS\nMake\nEWS\n29733.00\n2029-07-22 13:46.29",
+  "warnings": [
+    "Failed to parse user confirmed corners (cannot access local variable 'json' where it is not associated with a value); falling back to auto-detection."
+  ],
+  "detected_corners": [
+    [
+      0.0,
+      311.6832275390625
+    ],
+    [
+      599.0692138671875,
+      174.4803466796875
+    ],
+    [
+      703.2596435546875,
+      629.9226684570312
+    ],
+    [
+      92.551513671875,
+      808.7667236328125
+    ]
+  ],
+  "perspective_applied": true,
+  "original_image_path": "/Users/adminte/project/Ocr extraction/backend/data/images/doc_20261126_113403_615ea9_orig.jpg",
+  "corrected_image_path": "/Users/adminte/project/Ocr extraction/backend/data/images/doc_20261126_113403_615ea9_corrected.jpg"
+}

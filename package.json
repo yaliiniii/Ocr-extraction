@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "@andor83/ml-web-scanner": "^0.1.0",
+    "onnxruntime-web": "^1.31.1"
+  }
+}

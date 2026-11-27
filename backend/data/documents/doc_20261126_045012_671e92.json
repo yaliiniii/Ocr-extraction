@@ -1,0 +1,277 @@
+{
+  "id": "doc_20261126_045012_671e92",
+  "document_type": "bill",
+  "filename": "persp_bill.png",
+  "created_at": "2026-11-26T04:50:12.147772+00:00",
+  "created_at_formatted": "Nov 26, 2026, 04:50 AM",
+  "processing_status": "completed",
+  "extraction_accuracy": 97.9,
+  "summary": {
+    "vendor_name": "APEX RETAIL MART",
+    "customer_name": "John Doe",
+    "total_amount": "1540.50 INR",
+    "bill_number": "INV-2026-8891",
+    "date": "20/11/2026"
+  },
+  "thumbnail_b64": "data:image/jpeg;base64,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",
+  "dynamic_fields": [
+    {
+      "key": "vendor_name",
+      "label": "Vendor / Organization Name",
+      "value": "APEX RETAIL MART",
+      "confidence": 0.999,
+      "needs_review": false,
+      "category": "institution"
+    },
+    {
+      "key": "customer_name",
+      "label": "Customer / Student Name",
+      "value": "John Doe",
+      "confidence": 1.0,
+      "needs_review": false,
+      "category": "identity"
+    },
+    {
+      "key": "fees_amount",
+      "label": "Total Amount",
+      "value": "1540.50",
+      "confidence": 0.994,
+      "needs_review": false,
+      "category": "financial"
+    },
+    {
+      "key": "tax_amount",
+      "label": "Tax / GST Amount",
+      "value": "1234",
+      "confidence": 0.985,
+      "needs_review": false,
+      "category": "financial"
+    },
+    {
+      "key": "bill_number",
+      "label": "Bill / Invoice Number",
+      "value": "INV-2026-8891",
+      "confidence": 0.99,
+      "needs_review": false,
+      "category": "meta"
+    },
+    {
+      "key": "payment_date",
+      "label": "Payment / Bill Date",
+      "value": "20/11/2026",
+      "confidence": 0.984,
+      "needs_review": false,
+      "category": "meta"
+    },
+    {
+      "key": "payment_mode",
+      "label": "Payment Mode",
+      "value": "Upi",
+      "confidence": 0.9,
+      "needs_review": false,
+      "category": "financial"
+    },
+    {
+      "key": "gstin",
+      "label": "Gstin",
+      "value": "29ABCDE1234F1Z5",
+      "confidence": 0.985,
+      "needs_review": false,
+      "category": "general"
+    },
+    {
+      "key": "grand_total",
+      "label": "Grand Total",
+      "value": "1540.50 INR",
+      "confidence": 0.994,
+      "needs_review": false,
+      "category": "general"
+    },
+    {
+      "key": "currency",
+      "label": "Currency",
+      "value": "INR",
+      "confidence": 0.9,
+      "needs_review": false,
+      "category": "financial"
+    }
+  ],
+  "structured_data": {
+    "document_type": "bill",
+    "processing_status": "completed",
+    "bill_number": "INV-2026-8891",
+    "date": "20/11/2026",
+    "vendor_name": "APEX RETAIL MART",
+    "customer_name": "John Doe",
+    "total_amount": "1540.50",
+    "tax_amount": "1234",
+    "currency": "INR",
+    "dynamic_fields": [
+      {
+        "key": "vendor_name",
+        "label": "Vendor / Organization Name",
+        "value": "APEX RETAIL MART",
+        "confidence": 0.999,
+        "needs_review": false,
+        "category": "institution"
+      },
+      {
+        "key": "customer_name",
+        "label": "Customer / Student Name",
+        "value": "John Doe",
+        "confidence": 1.0,
+        "needs_review": false,
+        "category": "identity"
+      },
+      {
+        "key": "fees_amount",
+        "label": "Total Amount",
+        "value": "1540.50",
+        "confidence": 0.994,
+        "needs_review": false,
+        "category": "financial"
+      },
+      {
+        "key": "tax_amount",
+        "label": "Tax / GST Amount",
+        "value": "1234",
+        "confidence": 0.985,
+        "needs_review": false,
+        "category": "financial"
+      },
+      {
+        "key": "bill_number",
+        "label": "Bill / Invoice Number",
+        "value": "INV-2026-8891",
+        "confidence": 0.99,
+        "needs_review": false,
+        "category": "meta"
+      },
+      {
+        "key": "payment_date",
+        "label": "Payment / Bill Date",
+        "value": "20/11/2026",
+        "confidence": 0.984,
+        "needs_review": false,
+        "category": "meta"
+      },
+      {
+        "key": "payment_mode",
+        "label": "Payment Mode",
+        "value": "Upi",
+        "confidence": 0.9,
+        "needs_review": false,
+        "category": "financial"
+      },
+      {
+        "key": "gstin",
+        "label": "Gstin",
+        "value": "29ABCDE1234F1Z5",
+        "confidence": 0.985,
+        "needs_review": false,
+        "category": "general"
+      },
+      {
+        "key": "grand_total",
+        "label": "Grand Total",
+        "value": "1540.50 INR",
+        "confidence": 0.994,
+        "needs_review": false,
+        "category": "general"
+      },
+      {
+        "key": "currency",
+        "label": "Currency",
+        "value": "INR",
+        "confidence": 0.9,
+        "needs_review": false,
+        "category": "financial"
+      }
+    ],
+    "fields_detail": {
+      "vendor_name": {
+        "value": "APEX RETAIL MART",
+        "confidence": 0.999,
+        "needs_review": false,
+        "source_label": "Vendor / Organization Name"
+      },
+      "customer_name": {
+        "value": "John Doe",
+        "confidence": 1.0,
+        "needs_review": false,
+        "source_label": "Customer / Student Name"
+      },
+      "fees_amount": {
+        "value": "1540.50",
+        "confidence": 0.994,
+        "needs_review": false,
+        "source_label": "Total Amount"
+      },
+      "tax_amount": {
+        "value": "1234",
+        "confidence": 0.985,
+        "needs_review": false,
+        "source_label": "Tax / GST Amount"
+      },
+      "bill_number": {
+        "value": "INV-2026-8891",
+        "confidence": 0.99,
+        "needs_review": false,
+        "source_label": "Bill / Invoice Number"
+      },
+      "payment_date": {
+        "value": "20/11/2026",
+        "confidence": 0.984,
+        "needs_review": false,
+        "source_label": "Payment / Bill Date"
+      },
+      "payment_mode": {
+        "value": "Upi",
+        "confidence": 0.9,
+        "needs_review": false,
+        "source_label": "Payment Mode"
+      },
+      "gstin": {
+        "value": "29ABCDE1234F1Z5",
+        "confidence": 0.985,
+        "needs_review": false,
+        "source_label": "Gstin"
+      },
+      "grand_total": {
+        "value": "1540.50 INR",
+        "confidence": 0.994,
+        "needs_review": false,
+        "source_label": "Grand Total"
+      },
+      "currency": {
+        "value": "INR",
+        "confidence": 0.9,
+        "needs_review": false,
+        "source_label": "Currency"
+      }
+    }
+  },
+  "raw_text": "APEX RETAIL MART\nTAX INVOICE\nInvoice No: INV-2026-8891\nDate: 2026-11-20\nCustomer: John Doe\nGSTIN: 29ABCDE1234F1Z5\nItem Description\nQty\nPrice\nTotal\n1. Wireless Mouse\n1\n700.00\n700.00\n2. USB-C Cable\n2\n350.00\n700.00\nTax Amount: 140.50\nGrand Total: 1540.50 INR\nPayment Mode: UPI Paid\nThank you for shopping with us!",
+  "warnings": [],
+  "detected_corners": [
+    [
+      211.21002197265625,
+      202.54473876953125
+    ],
+    [
+      1019.5391235351562,
+      301.1192321777344
+    ],
+    [
+      934.701171875,
+      1232.099365234375
+    ],
+    [
+      137.81710815429688,
+      1119.5391845703125
+    ]
+  ],
+  "perspective_applied": true,
+  "original_image_path": "/Users/adminte/project/Ocr extraction/backend/data/images/doc_20261126_045012_671e92_orig.jpg",
+  "corrected_image_path": "/Users/adminte/project/Ocr extraction/backend/data/images/doc_20261126_045012_671e92_corrected.jpg"
+}

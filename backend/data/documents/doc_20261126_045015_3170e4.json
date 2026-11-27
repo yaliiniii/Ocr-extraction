@@ -1,0 +1,275 @@
+{
+  "id": "doc_20261126_045015_3170e4",
+  "document_type": "bank_passbook",
+  "filename": "passbook.png",
+  "created_at": "2026-11-26T04:50:15.259030+00:00",
+  "created_at_formatted": "Nov 26, 2026, 04:50 AM",
+  "processing_status": "completed",
+  "extraction_accuracy": 98.4,
+  "summary": {
+    "bank_name": "State Bank of India",
+    "customer_name": "John Doe",
+    "account_number": "987654321012",
+    "date": "15/01/2026"
+  },
+  "thumbnail_b64": "data:image/jpeg;base64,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",
+  "dynamic_fields": [
+    {
+      "key": "bank_name",
+      "label": "Bank Name",
+      "value": "State Bank of India",
+      "confidence": 0.95,
+      "needs_review": false,
+      "category": "institution"
+    },
+    {
+      "key": "account_holder_name",
+      "label": "Account Holder Name",
+      "value": "John Doe",
+      "confidence": 1.0,
+      "needs_review": false,
+      "category": "identity"
+    },
+    {
+      "key": "account_number",
+      "label": "Account Number",
+      "value": "987654321012",
+      "confidence": 0.995,
+      "needs_review": false,
+      "category": "financial"
+    },
+    {
+      "key": "ifsc_code",
+      "label": "IFSC Code",
+      "value": "SBIN0001234",
+      "confidence": 0.999,
+      "needs_review": false,
+      "category": "financial"
+    },
+    {
+      "key": "branch_name",
+      "label": "Branch Name",
+      "value": "MG Road Bangalore",
+      "confidence": 1.0,
+      "needs_review": false,
+      "category": "institution"
+    },
+    {
+      "key": "account_type",
+      "label": "Account Type",
+      "value": "Savings",
+      "confidence": 0.9,
+      "needs_review": false,
+      "category": "financial"
+    },
+    {
+      "key": "account_holder",
+      "label": "Account Holder",
+      "value": "John Doe",
+      "confidence": 1.0,
+      "needs_review": false,
+      "category": "general"
+    },
+    {
+      "key": "account_no",
+      "label": "Account No",
+      "value": "987654321012",
+      "confidence": 0.995,
+      "needs_review": false,
+      "category": "general"
+    },
+    {
+      "key": "cif_number",
+      "label": "Cif Number",
+      "value": "8812345678",
+      "confidence": 0.967,
+      "needs_review": false,
+      "category": "general"
+    },
+    {
+      "key": "issue_date",
+      "label": "Issue Date",
+      "value": "15/01/2026",
+      "confidence": 0.999,
+      "needs_review": false,
+      "category": "general"
+    }
+  ],
+  "structured_data": {
+    "document_type": "bank_passbook",
+    "processing_status": "completed",
+    "bank_name": "State Bank of India",
+    "account_holder_name": "John Doe",
+    "account_number": "987654321012",
+    "ifsc_code": "SBIN0001234",
+    "branch_name": "MG Road Bangalore",
+    "account_type": "Savings",
+    "dynamic_fields": [
+      {
+        "key": "bank_name",
+        "label": "Bank Name",
+        "value": "State Bank of India",
+        "confidence": 0.95,
+        "needs_review": false,
+        "category": "institution"
+      },
+      {
+        "key": "account_holder_name",
+        "label": "Account Holder Name",
+        "value": "John Doe",
+        "confidence": 1.0,
+        "needs_review": false,
+        "category": "identity"
+      },
+      {
+        "key": "account_number",
+        "label": "Account Number",
+        "value": "987654321012",
+        "confidence": 0.995,
+        "needs_review": false,
+        "category": "financial"
+      },
+      {
+        "key": "ifsc_code",
+        "label": "IFSC Code",
+        "value": "SBIN0001234",
+        "confidence": 0.999,
+        "needs_review": false,
+        "category": "financial"
+      },
+      {
+        "key": "branch_name",
+        "label": "Branch Name",
+        "value": "MG Road Bangalore",
+        "confidence": 1.0,
+        "needs_review": false,
+        "category": "institution"
+      },
+      {
+        "key": "account_type",
+        "label": "Account Type",
+        "value": "Savings",
+        "confidence": 0.9,
+        "needs_review": false,
+        "category": "financial"
+      },
+      {
+        "key": "account_holder",
+        "label": "Account Holder",
+        "value": "John Doe",
+        "confidence": 1.0,
+        "needs_review": false,
+        "category": "general"
+      },
+      {
+        "key": "account_no",
+        "label": "Account No",
+        "value": "987654321012",
+        "confidence": 0.995,
+        "needs_review": false,
+        "category": "general"
+      },
+      {
+        "key": "cif_number",
+        "label": "Cif Number",
+        "value": "8812345678",
+        "confidence": 0.967,
+        "needs_review": false,
+        "category": "general"
+      },
+      {
+        "key": "issue_date",
+        "label": "Issue Date",
+        "value": "15/01/2026",
+        "confidence": 0.999,
+        "needs_review": false,
+        "category": "general"
+      }
+    ],
+    "fields_detail": {
+      "bank_name": {
+        "value": "State Bank of India",
+        "confidence": 0.95,
+        "needs_review": false,
+        "source_label": "Bank Name"
+      },
+      "account_holder_name": {
+        "value": "John Doe",
+        "confidence": 1.0,
+        "needs_review": false,
+        "source_label": "Account Holder Name"
+      },
+      "account_number": {
+        "value": "987654321012",
+        "confidence": 0.995,
+        "needs_review": false,
+        "source_label": "Account Number"
+      },
+      "ifsc_code": {
+        "value": "SBIN0001234",
+        "confidence": 0.999,
+        "needs_review": false,
+        "source_label": "IFSC Code"
+      },
+      "branch_name": {
+        "value": "MG Road Bangalore",
+        "confidence": 1.0,
+        "needs_review": false,
+        "source_label": "Branch Name"
+      },
+      "account_type": {
+        "value": "Savings",
+        "confidence": 0.9,
+        "needs_review": false,
+        "source_label": "Account Type"
+      },
+      "account_holder": {
+        "value": "John Doe",
+        "confidence": 1.0,
+        "needs_review": false,
+        "source_label": "Account Holder"
+      },
+      "account_no": {
+        "value": "987654321012",
+        "confidence": 0.995,
+        "needs_review": false,
+        "source_label": "Account No"
+      },
+      "cif_number": {
+        "value": "8812345678",
+        "confidence": 0.967,
+        "needs_review": false,
+        "source_label": "Cif Number"
+      },
+      "issue_date": {
+        "value": "15/01/2026",
+        "confidence": 0.999,
+        "needs_review": false,
+        "source_label": "Issue Date"
+      }
+    }
+  },
+  "raw_text": "STATE BANK OF INDIA\nSAVINGS BANK PASSBOOK\nBranch: MG Road Bangalore\nIFSC Code: SBIN0001234\nAccount Holder: John Doe\nAccount No: 987654321012\nAccount Type: Savings\nCIF Number: 8812345678\nIssue Date: 15/01/2026\nPhone: 080-25589000",
+  "warnings": [],
+  "detected_corners": [
+    [
+      14.972900390625,
+      14.83538818359375
+    ],
+    [
+      782.4373779296875,
+      13.828521728515625
+    ],
+    [
+      782.501220703125,
+      782.2022705078125
+    ],
+    [
+      15.466094970703125,
+      782.7882080078125
+    ]
+  ],
+  "perspective_applied": true,
+  "original_image_path": "/Users/adminte/project/Ocr extraction/backend/data/images/doc_20261126_045015_3170e4_orig.jpg",
+  "corrected_image_path": "/Users/adminte/project/Ocr extraction/backend/data/images/doc_20261126_045015_3170e4_corrected.jpg"
+}

@@ -1,0 +1,121 @@
+{
+  "id": "doc_20261125_055451_8401ba",
+  "document_type": "bill",
+  "filename": "scan_1795586087329.jpg",
+  "created_at": "2026-11-25T05:54:51.901834+00:00",
+  "created_at_formatted": "Nov 25, 2026, 05:54 AM",
+  "processing_status": "completed",
+  "summary": {
+    "vendor_name": "vate aan as lsa naio",
+    "date": "09/10/2011"
+  },
+  "thumbnail_b64": "data:image/jpeg;base64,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",
+  "dynamic_fields": [
+    {
+      "key": "vendor_name",
+      "label": "Vendor / Organization Name",
+      "value": "vate aan as lsa naio",
+      "confidence": 0.424,
+      "needs_review": true,
+      "category": "institution"
+    },
+    {
+      "key": "payment_date",
+      "label": "Payment / Bill Date",
+      "value": "09/10/2011",
+      "confidence": 0.936,
+      "needs_review": false,
+      "category": "meta"
+    },
+    {
+      "key": "currency",
+      "label": "Currency",
+      "value": "INR",
+      "confidence": 0.9,
+      "needs_review": false,
+      "category": "financial"
+    }
+  ],
+  "structured_data": {
+    "document_type": "bill",
+    "processing_status": "completed",
+    "bill_number": null,
+    "date": "09/10/2011",
+    "vendor_name": "vate aan as lsa naio",
+    "customer_name": null,
+    "total_amount": null,
+    "tax_amount": null,
+    "currency": "INR",
+    "dynamic_fields": [
+      {
+        "key": "vendor_name",
+        "label": "Vendor / Organization Name",
+        "value": "vate aan as lsa naio",
+        "confidence": 0.424,
+        "needs_review": true,
+        "category": "institution"
+      },
+      {
+        "key": "payment_date",
+        "label": "Payment / Bill Date",
+        "value": "09/10/2011",
+        "confidence": 0.936,
+        "needs_review": false,
+        "category": "meta"
+      },
+      {
+        "key": "currency",
+        "label": "Currency",
+        "value": "INR",
+        "confidence": 0.9,
+        "needs_review": false,
+        "category": "financial"
+      }
+    ],
+    "fields_detail": {
+      "vendor_name": {
+        "value": "vate aan as lsa naio",
+        "confidence": 0.424,
+        "needs_review": true,
+        "source_label": "Vendor / Organization Name"
+      },
+      "payment_date": {
+        "value": "09/10/2011",
+        "confidence": 0.936,
+        "needs_review": false,
+        "source_label": "Payment / Bill Date"
+      },
+      "currency": {
+        "value": "INR",
+        "confidence": 0.9,
+        "needs_review": false,
+        "source_label": "Currency"
+      }
+    }
+  },
+  "raw_text": "vate aan as lsa naio\n1.TE Wish Card - 7 (Pad)\n-7 volunteers required\n4 volunteers should be seated in the pods\nWrite Diwall wishes on the wish cards\n• Assign volunteers who are interested and have good handarting\n2. Tin Jar (Green) - 5 (Table 1)\n3-5 volunteers required\nPut ane packet of cashews inside each in\n3. Tin Jar (Purple) - 5 (Table 2)\n3-5 volunteers required\nPut one packet of raisins inside each in\n4. Tin Jar (Yellow) - 5 (Table 3)\n3-5 volunteers required\nPut one packet of barf inside each in\n5. Tin Jar (Sky Blue) - 5 (Table 4)\n3-5 volunteers required\nPut the candle and badge packer insude each tin\n6. Iinside the Carton Box - 8 (Tables 5 & 6)\nPlace all 4 coloured tin jars inside the carton box\n7. Inside the Carton Box - 8 (Tables 7 & 8)\n• Place 1 umbrella inside the carton bos\n• Place 1 wish card inside the carton bos\nCheck that the box contains all 4 coloured tin ans.  umrall and\n• Close the carton box after completing the check\n3. Courier Cover / Label - 8 (Tables 9. 10. 11 & 12)\nPut the carton box inside the courer cover\nStick the label on the courter cover\nSend the package outside for scanning\n_",
+  "warnings": [
+    "Failed to parse user confirmed corners (cannot access local variable 'json' where it is not associated with a value); falling back to auto-detection."
+  ],
+  "detected_corners": [
+    [
+      368.6564025878906,
+      283.4978332519531
+    ],
+    [
+      720.0,
+      574.63037109375
+    ],
+    [
+      344.8839416503906,
+      1200.31591796875
+    ],
+    [
+      0.0,
+      841.977294921875
+    ]
+  ],
+  "perspective_applied": true,
+  "original_image_path": "/Users/adminte/project/Ocr extraction/backend/data/images/doc_20261125_055451_8401ba_orig.jpg",
+  "corrected_image_path": "/Users/adminte/project/Ocr extraction/backend/data/images/doc_20261125_055451_8401ba_corrected.jpg"
+}

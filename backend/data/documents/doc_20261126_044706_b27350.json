@@ -1,0 +1,99 @@
+{
+  "id": "doc_20261126_044706_b27350",
+  "document_type": "bill",
+  "filename": "scan_1795668417608.jpg",
+  "created_at": "2026-11-26T04:47:06.660278+00:00",
+  "created_at_formatted": "Nov 26, 2026, 04:47 AM",
+  "processing_status": "partial",
+  "summary": {
+    "vendor_name": "DWALI GIFT PACKING EVENT"
+  },
+  "thumbnail_b64": "data:image/jpeg;base64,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",
+  "dynamic_fields": [
+    {
+      "key": "vendor_name",
+      "label": "Vendor / Organization Name",
+      "value": "DWALI GIFT PACKING EVENT",
+      "confidence": 0.965,
+      "needs_review": false,
+      "category": "institution"
+    },
+    {
+      "key": "currency",
+      "label": "Currency",
+      "value": "INR",
+      "confidence": 0.9,
+      "needs_review": false,
+      "category": "financial"
+    }
+  ],
+  "structured_data": {
+    "document_type": "bill",
+    "processing_status": "partial",
+    "bill_number": null,
+    "date": null,
+    "vendor_name": "DWALI GIFT PACKING EVENT",
+    "customer_name": null,
+    "total_amount": null,
+    "tax_amount": null,
+    "currency": "INR",
+    "dynamic_fields": [
+      {
+        "key": "vendor_name",
+        "label": "Vendor / Organization Name",
+        "value": "DWALI GIFT PACKING EVENT",
+        "confidence": 0.965,
+        "needs_review": false,
+        "category": "institution"
+      },
+      {
+        "key": "currency",
+        "label": "Currency",
+        "value": "INR",
+        "confidence": 0.9,
+        "needs_review": false,
+        "category": "financial"
+      }
+    ],
+    "fields_detail": {
+      "vendor_name": {
+        "value": "DWALI GIFT PACKING EVENT",
+        "confidence": 0.965,
+        "needs_review": false,
+        "source_label": "Vendor / Organization Name"
+      },
+      "currency": {
+        "value": "INR",
+        "confidence": 0.9,
+        "needs_review": false,
+        "source_label": "Currency"
+      }
+    }
+  },
+  "raw_text": "DWALI GIFT PACKING EVENT\nTABLE-WISE VOLUNTEER REQUIREMENTS\n1. 18 Wian Canrd-1 (Pod)\nS.1 metteere regptred\nYese Dhest wetes on the wean carde\n2. foe dor (Gees -S (fate )\n3.4 vstunteers repplirad\nPut one pecihel of castews nside esch in\n3. Tin Jer (P urgle) - S (f atle 2)\nPol ore pecitet of rmesins neade esch in\nà.5 stters renplined\n4. Tie ser (Y alow) - $ (7 atte 3)\nPot one packet of sant mside each din\n6. Tie Jar (Sky Bloe) - 5 (Table 4)\nà-45 vstonteere regtred\nPot the cande and bedge pachat inside esch in\n6. Inside She Carton Boe - 8 (Tatles 5 & 6)\nPlase afl & ookouned se pans inside the carton box\n7. Imside the Carton Boe - 8 (T ables 7 & 8)\nPlace 1 umtale nside the caton tos\nPlace 1 wch caned inside the canton bon\nCinse the carton bor after completing the theck\n6. Cooer Cover / Latel - 8 (T abtes 9. 10, 11 & 12)\nPut fhue carton box inside the courier couter\nStrck She isbel on the courtier coven\nSend the peckage coside for scansing\n—一",
+  "warnings": [
+    "Failed to parse user confirmed corners (cannot access local variable 'json' where it is not associated with a value); falling back to auto-detection.",
+    "DocAligner snapped to inner box; expanded to outer document boundary."
+  ],
+  "detected_corners": [
+    [
+      96.70925903320312,
+      384.0039367675781
+    ],
+    [
+      720.0,
+      488.5782775878906
+    ],
+    [
+      607.8466796875,
+      1186.428466796875
+    ],
+    [
+      0.0,
+      1081.8541259765625
+    ]
+  ],
+  "perspective_applied": true,
+  "original_image_path": "/Users/adminte/project/Ocr extraction/backend/data/images/doc_20261126_044706_b27350_orig.jpg",
+  "corrected_image_path": "/Users/adminte/project/Ocr extraction/backend/data/images/doc_20261126_044706_b27350_corrected.jpg"
+}
